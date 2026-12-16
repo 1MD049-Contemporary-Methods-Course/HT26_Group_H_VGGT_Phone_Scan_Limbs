@@ -1,0 +1,24 @@
+# Python 3.11. Versions used on an Apple M4 Mac (MPS); CUDA works the same.
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.2
+matplotlib==3.11.2
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+trimesh==5.2.4
+huggingface_hub==2.7.0
+einops==0.8.2
+safetensors==0.8.0
+omegaconf==2.4.0
+imageio==2.38.2
+plyfile==1.1.3
+e3nn==0.6.0
+evo==1.38.3
+moviepy==1.0.3
+addict==2.4.0
+# Model code (install each with `pip install --no-deps -e <repo>`):
+#   https://github.com/facebookresearch/vggt
+#   https://github.com/facebookresearch/vggt-omega
+#   https://github.com/ByteDance-Seed/Depth-Anything-3

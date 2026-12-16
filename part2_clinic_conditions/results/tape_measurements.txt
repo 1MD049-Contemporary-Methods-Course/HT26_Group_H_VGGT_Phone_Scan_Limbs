@@ -1,0 +1,7 @@
+
+card: 8.56 x 5.40 cm (standard size)
+ring 0 cm from wrist: 16.0 cm
+ring 5 cm from wrist: 18.2 cm
+ring 10 cm from wrist: 23.0 cm
+ring 15 cm from wrist: 26.0 cm
+ring 20 cm from wrist (nearest the elbow): 24.5 cm
