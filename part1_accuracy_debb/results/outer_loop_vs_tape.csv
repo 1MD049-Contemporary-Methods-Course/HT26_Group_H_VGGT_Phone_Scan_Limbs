@@ -1,0 +1,22 @@
+model,frames,ring_cm,tape_cm,outer_loop_cm,outer_vs_tape_pct
+DA3 default cameras,20,5,16.5,31.2,88.9
+DA3 default cameras,20,10,19.4,35.3,81.9
+DA3 default cameras,20,15,23.0,40.0,73.9
+DA3 ray pose,40,5,16.5,17.1,4
+DA3 ray pose,40,10,19.4,20.3,5
+DA3 ray pose,40,15,23.0,24.7,7
+DA3 ray pose,35 (close-ups removed),5,16.5,15.9,-4
+DA3 ray pose,35 (close-ups removed),10,19.4,19.4,0
+DA3 ray pose,35 (close-ups removed),15,23.0,23.3,1
+DA3 ray pose,60,5,16.5,19.1,16
+DA3 ray pose,60,10,19.4,22.3,15
+DA3 ray pose,60,15,23.0,27.5,20
+VGGT-Omega,40,5,16.5,16.8,2
+VGGT-Omega,40,10,19.4,21.0,8
+VGGT-Omega,40,15,23.0,26.0,13
+VGGT-Omega,35 (close-ups removed),5,16.5,,3
+VGGT-Omega,35 (close-ups removed),10,19.4,,10
+VGGT-Omega,35 (close-ups removed),15,23.0,,16
+DA3 ray pose,20,5,16.5,17.1,4
+DA3 ray pose,20,10,19.4,21.6,11
+DA3 ray pose,20,15,23.0,26.8,17
