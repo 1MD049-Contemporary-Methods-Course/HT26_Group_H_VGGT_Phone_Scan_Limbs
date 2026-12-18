@@ -9,7 +9,7 @@ video, as a cheap alternative to tape and 3D scanners when fitting prostheses. W
 
 | Part | Question | Folder |
 |---|---|---|
-| 1 | How accurate is it? | to be added |
+| 1 | How accurate is it? | [`part1_accuracy_debb/`](part1_accuracy_debb/) |
 | 2 | Does it hold up in real clinic conditions (light, motion, capture setup)? | [`part2_clinic_conditions/`](part2_clinic_conditions/) |
 | 3 | Can a clinic trust it? Repeatability, clinical readiness and cost (speed, GPU) | [`part3_clinical_trust_fahim/`](part3_clinical_trust_fahim/) |
 
